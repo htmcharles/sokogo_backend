@@ -6,12 +6,12 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "server": "nodemon index.js",
-    "start": "node init && node index.js",
-    "start:safe": "node init && node scripts/start-server.js",
-    "start:auto": "node init && node index.js",
+    "start": "node index.js",
+    "start:safe": "node scripts/start-server.js",
+    "start:auto": "node index.js",
     "kill-port": "node scripts/kill-port.js",
     "kill-port:8000": "node scripts/kill-port.js 8000",
-    "dev": "node init && nodemon index.js",
+    "dev": "nodemon index.js",
     "test-auth": "node test_auth.js"
   },
   "keywords": [
